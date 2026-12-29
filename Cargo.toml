@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = ["crates/rendezvous-server","crates/vasa-share-slint"]
+
+[workspace.dependencies]
+log = "0.4.35"
+anyhow = "1.0.105"
