@@ -4,4 +4,5 @@ members = ["crates/rendezvous-server","crates/vasa-share-slint"]
 
 [workspace.dependencies]
 log = "0.4.35"
+env_logger = "0.11.13"
 anyhow = "1.0.105"
