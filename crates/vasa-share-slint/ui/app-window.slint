@@ -1,17 +1,18 @@
 import { Button, VerticalBox } from "std-widgets.slint";
 
 export component AppWindow inherits Window {
-    in-out property <int> counter: 42;
-    callback request-increase-value();
+    in-out property <string> ip-addr-pub: "Please Refresh to get VSP Addr";
+    in-out property <string> my-room-id: "Please Refresh to get Room ID";
+    callback request-refresh-ip();
     VerticalBox {
         Text {
-            text: "Counter: \{root.counter}";
+            text: root.ip-addr-pub;
         }
 
         Button {
-            text: "Increase value";
+            text: "Refresh";
             clicked => {
-                root.request-increase-value();
+                root.request-refresh-ip();
             }
         }
     }
